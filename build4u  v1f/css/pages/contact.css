@@ -6599,6 +6599,7 @@ body.admin-bar #main.b4u-final-content {
 
 #main.b4u-final-content .ctu2-wa-head {
   grid-area:head;
+  min-width:0;
   display:flex;
   align-items:center;
   justify-content:space-between;
@@ -6636,6 +6637,7 @@ body.admin-bar #main.b4u-final-content {
 #main.b4u-final-content .ctu2-wa-qr {
   grid-area:qr;
   align-self:start;
+  min-width:0;
   width:100%;
 }
 
@@ -6647,6 +6649,8 @@ body.admin-bar #main.b4u-final-content {
 
 #main.b4u-final-content .ctu2-hero-wa h2 {
   grid-area:title;
+  min-width:0;
+  max-width:100%;
   margin:0;
   font-size:clamp(22px,2vw,26px);
   line-height:1.22;
@@ -6655,6 +6659,8 @@ body.admin-bar #main.b4u-final-content {
 
 #main.b4u-final-content .ctu2-hero-wa > p {
   grid-area:copy;
+  min-width:0;
+  max-width:100%;
   margin:0;
   color:#B9CBDD;
   font-size:15px;
@@ -6664,7 +6670,7 @@ body.admin-bar #main.b4u-final-content {
 #main.b4u-final-content .ctu2-wa-rows {
   grid-area:rows;
   display:grid;
-  gap:10px;
+  gap:12px;
   margin-top:0;
 }
 
@@ -6672,7 +6678,7 @@ body.admin-bar #main.b4u-final-content {
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:14px;
+  gap:12px;
   padding:14px 16px;
   border-radius:10px;
   background:rgba(6,15,28,.55);
