@@ -1,0 +1,266 @@
+{
+  "404": {
+    "key": "404",
+    "label": "404",
+    "path": null,
+    "template": null,
+    "title": "Page not found | Build4U",
+    "description": "The page you were looking for could not be found.",
+    "schema": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ProfessionalService\",\"@id\":\"https://build4u.in/#organization\",\"name\":\"Build4U\",\"url\":\"https://build4u.in\",\"email\":\"support@build4u.in\",\"telephone\":\"+917007607191\",\"description\":\"Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof: websites, WhatsApp Business Platform, search visibility, social presence and email marketing for Indian SMEs.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"MIG-49, Barra-6\",\"addressLocality\":\"Kanpur\",\"addressRegion\":\"Uttar Pradesh\",\"postalCode\":\"208027\",\"addressCountry\":\"IN\"},\"areaServed\":\"IN\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"ASRSBot Technology\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://build4u.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Page not found\",\"item\":\"https://build4u.in/404/\"}]}]}</script>",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"noindex, nofollow\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/404/\" />\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"geo.region\" content=\"IN-UP\" />\n    <meta name=\"geo.placename\" content=\"Kanpur\" />\n    <meta name=\"author\" content=\"Build4U\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>"
+    ]
+  },
+  "home": {
+    "key": "home",
+    "label": "Home",
+    "path": "/",
+    "template": "page-templates/home.php",
+    "title": "Build4U | Websites, WhatsApp, SEO, Social & Email Marketing",
+    "description": "One digital partner for your website, WhatsApp communication, search visibility, social presence and email marketing. Free digital presence assessment for Indian SMEs and startups.",
+    "schema": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ProfessionalService\",\"@id\":\"https://build4u.in/#organization\",\"name\":\"Build4U\",\"url\":\"https://build4u.in\",\"email\":\"support@build4u.in\",\"telephone\":\"+917007607191\",\"description\":\"Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof: websites, WhatsApp Business Platform, search visibility, social presence and email marketing for Indian SMEs.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"MIG-49, Barra-6\",\"addressLocality\":\"Kanpur\",\"addressRegion\":\"Uttar Pradesh\",\"postalCode\":\"208027\",\"addressCountry\":\"IN\"},\"areaServed\":\"IN\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"ASRSBot Technology\"}},{\"@type\":\"WebSite\",\"@id\":\"https://build4u.in/#website\",\"url\":\"https://build4u.in/\",\"name\":\"Build4U\",\"publisher\":{\"@id\":\"https://build4u.in/#organization\"},\"inLanguage\":\"en-IN\"},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What digital services do you provide?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Five solutions that work on their own or together: Website4U (website development), WhatsApp4U (WhatsApp Business API), SEO4U (search engine optimisation), SMO4U (social media optimisation) and Marketing4U (email marketing).\"}},{\"@type\":\"Question\",\"name\":\"Can I choose only one service?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Start with one solution or combine them. Each is built to work with the others.\"}},{\"@type\":\"Question\",\"name\":\"Can you manage my website and digital marketing together?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Website, WhatsApp, search, social and email are planned together so your channels support each other instead of competing.\"}},{\"@type\":\"Question\",\"name\":\"How do I know which service my business needs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We start from the outcome you want and combine the solutions that move it. The free digital presence assessment is the fastest way to find out.\"}},{\"@type\":\"Question\",\"name\":\"Do you work with small businesses?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We help Indian SMEs, MSMEs, startups, manufacturers, traders, exporters, professional firms, and local and e-commerce businesses.\"}},{\"@type\":\"Question\",\"name\":\"What information do you need before starting?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Your business, your audience, your current website and the enquiries you want more of.\"}},{\"@type\":\"Question\",\"name\":\"How do project timelines work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We agree milestones before starting, so you know what happens in each stage. Timelines depend on scope.\"}},{\"@type\":\"Question\",\"name\":\"Do you provide ongoing support?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Ongoing support after launch is part of how we work, alongside recurring services such as SEO, social, email, maintenance and support.\"}},{\"@type\":\"Question\",\"name\":\"Can existing websites be redesigned or optimised?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Website redesign is part of Website4U, and SEO4U can audit and improve an existing site without a full rebuild.\"}},{\"@type\":\"Question\",\"name\":\"How can I request a proposal?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Request a consultation or message us on WhatsApp. We review your requirement, contact you the way you prefer, and you receive a clear recommendation and quote.\"}}]}]}</script>",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/\" />\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"geo.region\" content=\"IN-UP\" />\n    <meta name=\"geo.placename\" content=\"Kanpur\" />\n    <meta name=\"author\" content=\"Build4U\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/vendor/gsap/gsap.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/ScrollTrigger.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/lenis.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/home-hero.js\"></script>"
+    ]
+  },
+  "services-website4u": {
+    "key": "services-website4u",
+    "label": "Solution: Website4U",
+    "path": "/solutions/website4u/",
+    "template": "page-templates/services-website4u.php",
+    "title": "Website Development | Website4U by Build4U",
+    "description": "Mobile-first business websites with pages and content prepared around your business. Start with Website4U alone or pair Website4U + SEO4U and our 5-in-1 ecosystem as you grow.",
+    "schema": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ProfessionalService\",\"@id\":\"https://build4u.in/#organization\",\"name\":\"Build4U\",\"url\":\"https://build4u.in\",\"email\":\"support@build4u.in\",\"telephone\":\"+917007607191\",\"description\":\"Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof: websites, WhatsApp Business Platform, search visibility, social presence and email marketing for Indian SMEs.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"MIG-49, Barra-6\",\"addressLocality\":\"Kanpur\",\"addressRegion\":\"Uttar Pradesh\",\"postalCode\":\"208027\",\"addressCountry\":\"IN\"},\"areaServed\":\"IN\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"ASRSBot Technology\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://build4u.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://build4u.in/solutions/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Website4U\",\"item\":\"https://build4u.in/solutions/website4u/\"}]},{\"@type\":\"Service\",\"name\":\"Website4U \\u2013 Website Development Solution\",\"serviceType\":\"Website Development Solution\",\"description\":\"Build mobile-first business websites with clear structure and content prepared according to your business, designed to work standalone or within the Build4U 5-in-1 digital ecosystem.\",\"provider\":{\"@id\":\"https://build4u.in/#organization\"},\"areaServed\":\"IN\",\"url\":\"https://build4u.in/solutions/website4u/\"},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do I have to buy all five solutions, or can I start only with Website4U?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"You can start only with Website4U or with any single solution your business needs right now. You can add SEO4U, WhatsApp4U, SMO4U, or Marketing4U later whenever you grow.\"}},{\"@type\":\"Question\",\"name\":\"Does Website4U include an SEO-ready website on its own?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Website4U prepares a responsive website with pages and content written according to your business. When you want a search-optimised, SEO-ready website built to rank on Google and AI search, that is delivered through Website4U + SEO4U.\"}},{\"@type\":\"Question\",\"name\":\"We are a small SME or early-stage startup — can we start small and expand later?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Many SMEs and startups begin with a focused 4-to-6 page business website or launch page, then add new sections, payments, or connected channels as enquiries grow.\"}},{\"@type\":\"Question\",\"name\":\"Who prepares the content if we only have rough notes or an old brochure?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Share your rough notes, product list, or brochure in a short call, and we organise clear, natural website content according to your business offerings.\"}},{\"@type\":\"Question\",\"name\":\"Can you refresh our old website and connect enquiries to WhatsApp?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We redesign outdated websites for mobile comfort and include direct enquiry forms and WhatsApp click-to-chat buttons, with WhatsApp4U available whenever you need team inbox automation.\"}},{\"@type\":\"Question\",\"name\":\"Will the domain name, hosting, and website stay in our own name?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Always. We help set up domain and hosting accounts directly in your business name so you retain full ownership from day one.\"}}]}]}</script>",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/solutions/website4u/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/solutions/website4u/\" />\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"geo.region\" content=\"IN-UP\" />\n    <meta name=\"geo.placename\" content=\"Kanpur\" />\n    <meta name=\"author\" content=\"Build4U\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/vendor/gsap/gsap.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/ScrollTrigger.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/lenis.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/technology.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/website4u.js\"></script>"
+    ]
+  },
+  "services-whatsapp4u": {
+    "key": "services-whatsapp4u",
+    "label": "Solution: WhatsApp4U",
+    "path": "/solutions/whatsapp4u/",
+    "template": "page-templates/services-whatsapp4u.php",
+    "title": "WhatsApp Business API | WhatsApp4U by Build4U",
+    "description": "Organise customer enquiries, shared team replies, and approved notifications on the official WhatsApp Business Platform. Start with WhatsApp4U alone or connect our 5-in-1 ecosystem anytime.",
+    "schema": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ProfessionalService\",\"@id\":\"https://build4u.in/#organization\",\"name\":\"Build4U\",\"url\":\"https://build4u.in\",\"email\":\"support@build4u.in\",\"telephone\":\"+917007607191\",\"description\":\"Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof: websites, WhatsApp Business Platform, search visibility, social presence and email marketing for Indian SMEs.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"MIG-49, Barra-6\",\"addressLocality\":\"Kanpur\",\"addressRegion\":\"Uttar Pradesh\",\"postalCode\":\"208027\",\"addressCountry\":\"IN\"},\"areaServed\":\"IN\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"ASRSBot Technology\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://build4u.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://build4u.in/solutions/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"WhatsApp4U\",\"item\":\"https://build4u.in/solutions/whatsapp4u/\"}]},{\"@type\":\"Service\",\"name\":\"WhatsApp4U \\u2013 WhatsApp Business API Solution\",\"serviceType\":\"WhatsApp Business API Solution\",\"description\":\"Manage customer enquiries calmly with WhatsApp4U: official WhatsApp Business Platform setup, shared team inbox, polite after-hours greetings, and approved notifications.\",\"provider\":{\"@id\":\"https://build4u.in/#organization\"},\"areaServed\":\"IN\",\"url\":\"https://build4u.in/solutions/whatsapp4u/\"},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can we use WhatsApp4U on its own without taking other Build4U services?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. You can start with WhatsApp4U alone to organise customer chats, team replies, and approved notifications, and connect Website4U, SEO4U, SMO4U, or Marketing4U later.\"}},{\"@type\":\"Question\",\"name\":\"How is the official WhatsApp Business Platform different from the free app on my phone?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Meta's official platform lets your whole team share one business number with clear chat ownership, polite after-hours replies, and safe approved notifications.\"}},{\"@type\":\"Question\",\"name\":\"Will our customers have to download any new app?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Customers simply message you on the regular WhatsApp they already use.\"}},{\"@type\":\"Question\",\"name\":\"Can we keep our existing phone number, and how do you prevent number bans?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"In most cases yes, after checking Meta eligibility. We use official platform access, approved templates, and consent-based messaging only.\"}},{\"@type\":\"Question\",\"name\":\"Is WhatsApp4U practical for a small 3-to-5 person SME or early startup?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Small teams see immediate relief by moving scattered chats into one shared inbox with polite evening acknowledgements.\"}},{\"@type\":\"Question\",\"name\":\"Can WhatsApp4U connect to our current website, social profiles, or email later?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. WhatsApp entry points can connect to your existing website and social bios right away and sync with our 5-in-1 ecosystem anytime.\"}}]}]}</script>",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/solutions/whatsapp4u/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/solutions/whatsapp4u/\" />\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"geo.region\" content=\"IN-UP\" />\n    <meta name=\"geo.placename\" content=\"Kanpur\" />\n    <meta name=\"author\" content=\"Build4U\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/vendor/gsap/gsap.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/ScrollTrigger.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/lenis.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/technology.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/website4u.js\"></script>"
+    ]
+  },
+  "services-seo4u": {
+    "key": "services-seo4u",
+    "label": "Solution: SEO4U",
+    "path": "/solutions/seo4u/",
+    "template": "page-templates/services-seo4u.php",
+    "title": "Search Engine Optimisation (SEO, GEO, AIO, SXO & AEO) | SEO4U by Build4U",
+    "description": "Help buyers find your business across Google Search, Maps, direct answer boxes, and AI assistants with SEO, GEO, AIO, SXO, and AEO — standalone on your existing site or paired with Website4U.",
+    "schema": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ProfessionalService\",\"@id\":\"https://build4u.in/#organization\",\"name\":\"Build4U\",\"url\":\"https://build4u.in\",\"email\":\"support@build4u.in\",\"telephone\":\"+917007607191\",\"description\":\"Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof: websites, WhatsApp Business Platform, search visibility, social presence and email marketing for Indian SMEs.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"MIG-49, Barra-6\",\"addressLocality\":\"Kanpur\",\"addressRegion\":\"Uttar Pradesh\",\"postalCode\":\"208027\",\"addressCountry\":\"IN\"},\"areaServed\":\"IN\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"ASRSBot Technology\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://build4u.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://build4u.in/solutions/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"SEO4U\",\"item\":\"https://build4u.in/solutions/seo4u/\"}]},{\"@type\":\"Service\",\"name\":\"SEO4U \\u2013 Modern Search Optimisation (SEO, GEO, AIO, SXO & AEO)\",\"serviceType\":\"Search Engine Optimisation Solution\",\"description\":\"Improve organic and AI search visibility with SEO4U across SEO, GEO, AIO, SXO, and AEO for SMEs, startups, and industries.\",\"provider\":{\"@id\":\"https://build4u.in/#organization\"},\"areaServed\":\"IN\",\"url\":\"https://build4u.in/solutions/seo4u/\"},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Why do you include 5 search methods (SEO, GEO, AIO, SXO, and AEO) instead of old-style SEO alone?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"SEO helps you rank on Google Search and Maps; GEO helps AI summaries cite your brand; AIO keeps your business facts unmistakable to AI systems; AEO wins direct question and voice answers; and SXO turns search clicks into comfortable mobile enquiries.\"}},{\"@type\":\"Question\",\"name\":\"Can I start only with SEO4U on my existing website without rebuilding it?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. You can start with SEO4U alone on your existing website, or pair Website4U + SEO4U when building a new SEO-ready website.\"}},{\"@type\":\"Question\",\"name\":\"How long does ethical search optimisation realistically take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Technical fixes and local profile improvements often show early signs within weeks, while steady organic movement and AI citations typically build between six and twelve weeks and compound over time.\"}},{\"@type\":\"Question\",\"name\":\"Does SEO4U make sense for small SMEs, local businesses, and early startups?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. By focusing on city searches, specific startup use cases, and direct buyer questions through AEO and GEO, smaller businesses regularly attract high-intent enquiries.\"}},{\"@type\":\"Question\",\"name\":\"Do you promise guaranteed #1 rankings on Google?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Nobody controls Google or AI search algorithms. We commit to thorough research, clean technical health, buyer-focused writing, and plain-language monthly reporting.\"}},{\"@type\":\"Question\",\"name\":\"How can SEO4U connect with WhatsApp, social media, or email later?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"As search enquiries grow, you can connect WhatsApp4U for instant team replies, SMO4U for active social proof, or Marketing4U for warm email follow-ups.\"}}]}]}</script>",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/solutions/seo4u/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/solutions/seo4u/\" />\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"geo.region\" content=\"IN-UP\" />\n    <meta name=\"geo.placename\" content=\"Kanpur\" />\n    <meta name=\"author\" content=\"Build4U\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/vendor/gsap/gsap.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/ScrollTrigger.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/lenis.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/technology.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/website4u.js\"></script>"
+    ]
+  },
+  "services-smo4u": {
+    "key": "services-smo4u",
+    "label": "Solution: SMO4U",
+    "path": "/solutions/smo4u/",
+    "template": "page-templates/services-smo4u.php",
+    "title": "Social Media Optimisation | SMO4U by Build4U",
+    "description": "Build a warm, consistent brand presence across Instagram, LinkedIn, Facebook, and YouTube with planned monthly calendars. Start with SMO4U alone or connect our 5-in-1 ecosystem anytime.",
+    "schema": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ProfessionalService\",\"@id\":\"https://build4u.in/#organization\",\"name\":\"Build4U\",\"url\":\"https://build4u.in\",\"email\":\"support@build4u.in\",\"telephone\":\"+917007607191\",\"description\":\"Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof: websites, WhatsApp Business Platform, search visibility, social presence and email marketing for Indian SMEs.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"MIG-49, Barra-6\",\"addressLocality\":\"Kanpur\",\"addressRegion\":\"Uttar Pradesh\",\"postalCode\":\"208027\",\"addressCountry\":\"IN\"},\"areaServed\":\"IN\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"ASRSBot Technology\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://build4u.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://build4u.in/solutions/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"SMO4U\",\"item\":\"https://build4u.in/solutions/smo4u/\"}]},{\"@type\":\"Service\",\"name\":\"SMO4U \\u2013 Social Media Optimisation Solution\",\"serviceType\":\"Social Media Optimisation Solution\",\"description\":\"Build a calm, recognisable social media presence with SMO4U: profile clarity, monthly content calendars, consistent brand design, and genuine community engagement.\",\"provider\":{\"@id\":\"https://build4u.in/#organization\"},\"areaServed\":\"IN\",\"url\":\"https://build4u.in/solutions/smo4u/\"},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I start only with SMO4U without taking a website or other services?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. You can begin solely with SMO4U to strengthen your profiles, brand look, and monthly publishing rhythm, then connect Website4U, WhatsApp4U, SEO4U, or Marketing4U later.\"}},{\"@type\":\"Question\",\"name\":\"Which social media platforms should an SME or startup focus on first?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We recommend the two or three channels where your actual buyers spend time — such as LinkedIn and Instagram for B2B SMEs and startups, or Instagram and Facebook for clinics, retail, and local services.\"}},{\"@type\":\"Question\",\"name\":\"Do we get to see and approve posts before they go live?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Always. Every month we share a clean content calendar with planned topics, visuals, and captions for your approval before publishing.\"}},{\"@type\":\"Question\",\"name\":\"How do you handle comments and direct messages from interested buyers?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Common questions receive friendly, prompt responses, while pricing or project enquiries are routed directly to your team or WhatsApp4U.\"}},{\"@type\":\"Question\",\"name\":\"Is SMO4U organic presence or paid advertising?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"SMO4U focuses on building organic brand presence, profile clarity, and steady trust. Paid promotion is discussed separately if needed.\"}},{\"@type\":\"Question\",\"name\":\"Do we keep full ownership of our social accounts and creative files?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, 100%. All handles remain in your business name and you keep every creative asset and editable template.\"}}]}]}</script>",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/solutions/smo4u/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/solutions/smo4u/\" />\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"geo.region\" content=\"IN-UP\" />\n    <meta name=\"geo.placename\" content=\"Kanpur\" />\n    <meta name=\"author\" content=\"Build4U\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/vendor/gsap/gsap.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/ScrollTrigger.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/lenis.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/technology.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/website4u.js\"></script>"
+    ]
+  },
+  "services-marketing4u": {
+    "key": "services-marketing4u",
+    "label": "Solution: Marketing4U",
+    "path": "/solutions/marketing4u/",
+    "template": "page-templates/services-marketing4u.php",
+    "title": "Email Marketing | Marketing4U by Build4U",
+    "description": "Stay thoughtfully in touch with opted-in prospects and customers through verified, spam-safe email follow-ups and newsletters. Start with Marketing4U alone or connect our 5-in-1 ecosystem anytime.",
+    "schema": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ProfessionalService\",\"@id\":\"https://build4u.in/#organization\",\"name\":\"Build4U\",\"url\":\"https://build4u.in\",\"email\":\"support@build4u.in\",\"telephone\":\"+917007607191\",\"description\":\"Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof: websites, WhatsApp Business Platform, search visibility, social presence and email marketing for Indian SMEs.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"MIG-49, Barra-6\",\"addressLocality\":\"Kanpur\",\"addressRegion\":\"Uttar Pradesh\",\"postalCode\":\"208027\",\"addressCountry\":\"IN\"},\"areaServed\":\"IN\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"ASRSBot Technology\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://build4u.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://build4u.in/solutions/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Marketing4U\",\"item\":\"https://build4u.in/solutions/marketing4u/\"}]},{\"@type\":\"Service\",\"name\":\"Marketing4U \\u2013 Email Marketing Solution\",\"serviceType\":\"Email Marketing Solution\",\"description\":\"Nurture consented leads and repeat buyers with Marketing4U: verified sending domains, clean audience segments, helpful newsletters, and polite follow-up journeys.\",\"provider\":{\"@id\":\"https://build4u.in/#organization\"},\"areaServed\":\"IN\",\"url\":\"https://build4u.in/solutions/marketing4u/\"},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I start only with Marketing4U without taking a new website or other services?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. You can start solely with Marketing4U using your existing customer and opt-in contacts, then connect Website4U, WhatsApp4U, SEO4U, or SMO4U anytime.\"}},{\"@type\":\"Question\",\"name\":\"Do you ever send to purchased or scraped email lists?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Never. We only work with clean, consented contacts who genuinely agreed to hear from your business.\"}},{\"@type\":\"Question\",\"name\":\"How do you keep our emails out of Gmail and Outlook spam folders?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We configure domain verification records properly, clean invalid addresses before sending, and email at a healthy rhythm only to opted-in recipients.\"}},{\"@type\":\"Question\",\"name\":\"What automated email flows work best for SMEs and startups?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Warm welcome overviews for new enquiries, polite check-ins for open quotes or trials, and gentle renewal or reorder reminders for past customers.\"}},{\"@type\":\"Question\",\"name\":\"Will we keep full ownership of our subscriber list and templates?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Always. Your email platform account, contact list, sending reputation, and editable templates stay registered in your own business name.\"}},{\"@type\":\"Question\",\"name\":\"How do we know if email follow-up is genuinely helping our business?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We measure inbox delivery, link clicks, direct replies, booked conversations, and repeat orders in a clear monthly summary.\"}}]}]}</script>",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/solutions/marketing4u/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/solutions/marketing4u/\" />\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"geo.region\" content=\"IN-UP\" />\n    <meta name=\"geo.placename\" content=\"Kanpur\" />\n    <meta name=\"author\" content=\"Build4U\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/vendor/gsap/gsap.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/ScrollTrigger.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/lenis.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/technology.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/website4u.js\"></script>"
+    ]
+  },
+  "about": {
+    "key": "about",
+    "label": "About",
+    "path": "/about/",
+    "template": "page-templates/about.php",
+    "title": "About Build4U | Websites, WhatsApp, SEO, Social & Email Marketing",
+    "description": "Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof for Indian SMEs — websites, WhatsApp Business Platform, search visibility, social presence and email marketing.",
+    "schema": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ProfessionalService\",\"@id\":\"https://build4u.in/#organization\",\"name\":\"Build4U\",\"url\":\"https://build4u.in\",\"email\":\"support@build4u.in\",\"telephone\":\"+917007607191\",\"description\":\"Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof: websites, WhatsApp Business Platform, search visibility, social presence and email marketing for Indian SMEs.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"MIG-49, Barra-6\",\"addressLocality\":\"Kanpur\",\"addressRegion\":\"Uttar Pradesh\",\"postalCode\":\"208027\",\"addressCountry\":\"IN\"},\"areaServed\":\"IN\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"ASRSBot Technology\"}},{\"@type\":\"AboutPage\",\"@id\":\"https://build4u.in/about/#about\",\"url\":\"https://build4u.in/about/\",\"name\":\"About Build4U\",\"isPartOf\":{\"@id\":\"https://build4u.in/#website\"},\"about\":{\"@id\":\"https://build4u.in/#organization\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://build4u.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"About\",\"item\":\"https://build4u.in/about/\"}]}]}</script>",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/vendor/gsap/gsap.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/ScrollTrigger.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/lenis.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/technology.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/website4u.js\"></script>"
+    ],
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/about/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/about/\" />\n    <meta property=\"og:title\" content=\"About Build4U | Websites, WhatsApp, SEO, Social & Email Marketing\" />\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"geo.region\" content=\"IN-UP\" />\n    <meta name=\"geo.placename\" content=\"Kanpur\" />\n    <meta name=\"author\" content=\"Build4U\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>"
+  },
+  "contact": {
+    "key": "contact",
+    "label": "Contact",
+    "path": "/contact/",
+    "template": "page-templates/contact.php",
+    "title": "Contact Build4U | Kanpur, Uttar Pradesh",
+    "description": "Contact Build4U in Kanpur, Uttar Pradesh. Reach us on WhatsApp at +91 70076 07191 or support@build4u.in — book a free digital presence assessment.",
+    "schema": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ProfessionalService\",\"@id\":\"https://build4u.in/#organization\",\"name\":\"Build4U\",\"url\":\"https://build4u.in\",\"email\":\"support@build4u.in\",\"telephone\":\"+917007607191\",\"description\":\"Build4U.in is owned by ASRSBot Technology. We combine technology and marketing under one roof: websites, WhatsApp Business Platform, search visibility, social presence and email marketing for Indian SMEs.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"MIG-49, Barra-6\",\"addressLocality\":\"Kanpur\",\"addressRegion\":\"Uttar Pradesh\",\"postalCode\":\"208027\",\"addressCountry\":\"IN\"},\"areaServed\":\"IN\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"ASRSBot Technology\"}},{\"@type\":\"ContactPage\",\"@id\":\"https://build4u.in/contact/#contact\",\"url\":\"https://build4u.in/contact/\",\"name\":\"Contact Build4U\",\"isPartOf\":{\"@id\":\"https://build4u.in/#website\"},\"about\":{\"@id\":\"https://build4u.in/#organization\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://build4u.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact\",\"item\":\"https://build4u.in/contact/\"}]}]}</script>",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/vendor/gsap/gsap.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/ScrollTrigger.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/vendor/gsap/lenis.min.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/technology.js\"></script>",
+      "<script defer src=\"{{THEME}}/js/website4u.js\"></script>"
+    ],
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/contact/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/contact/\" />\n    <meta property=\"og:title\" content=\"Contact Build4U | Kanpur, Uttar Pradesh\" />\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"geo.region\" content=\"IN-UP\" />\n    <meta name=\"geo.placename\" content=\"Kanpur\" />\n    <meta name=\"author\" content=\"Build4U\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>"
+  },
+  "faq": {
+    "key": "faq",
+    "label": "FAQ",
+    "path": "/faq/",
+    "template": "page-templates/faq.php",
+    "title": "Frequently Asked Questions | Build4U",
+    "description": "Straight answers about websites, WhatsApp Business Platform, SEO, social media and email marketing for Indian SMEs — grouped by solution.",
+    "schema": "",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/faq/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/faq/\" />\n    <meta property=\"og:title\" content=\"Frequently Asked Questions | Build4U\" />\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"geo.region\" content=\"IN-UP\" />\n    <meta name=\"geo.placename\" content=\"Kanpur\" />\n    <meta name=\"author\" content=\"Build4U\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>"
+    ]
+  },
+  "knowledge-hub": {
+    "key": "knowledge-hub",
+    "label": "Knowledge Hub",
+    "path": "/knowledge-hub/",
+    "template": "archive-knowledge_hub.php",
+    "title": "Knowledge Hub | Build4U",
+    "description": "Practical guides on websites, WhatsApp Business Platform, SEO, social media and email marketing — written by the team that builds them for Indian SMEs.",
+    "schema": "",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/knowledge-hub/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/knowledge-hub/\" />\n    <meta property=\"og:title\" content=\"Knowledge Hub | Build4U\" />\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"geo.region\" content=\"IN-UP\" />\n    <meta name=\"geo.placename\" content=\"Kanpur\" />\n    <meta name=\"author\" content=\"Build4U\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>"
+    ],
+    "provision": false
+  },
+  "_fallback": {
+    "key": "_fallback",
+    "label": "Fallback",
+    "path": null,
+    "template": null,
+    "title": "",
+    "description": "",
+    "schema": "",
+    "htmlAttrs": "",
+    "bodyAttrs": "",
+    "head_extra": "",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>"
+    ]
+  },
+  "terms": {
+    "key": "terms",
+    "label": "Terms & Conditions",
+    "path": "/terms/",
+    "template": "page-templates/terms.php",
+    "title": "Terms & Conditions | Build4U",
+    "description": "A clear summary of how Build4U services, project quotes and third-party platform charges are described. Build4U.in is owned by ASRSBot Technology.",
+    "schema": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Terms & Conditions | Build4U\",\"url\":\"https://build4u.in/terms/\"}</script>",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/terms/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/terms/\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>"
+    ]
+  },
+  "privacy-policy": {
+    "key": "privacy-policy",
+    "label": "Privacy Policy",
+    "path": "/privacy-policy/",
+    "template": "page-templates/privacy-policy.php",
+    "title": "Privacy Policy | Build4U",
+    "description": "This page explains what information the Build4U enquiry form asks for and how Build4U uses those details. Build4U.in is owned by ASRSBot Technology.",
+    "schema": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Privacy Policy | Build4U\",\"url\":\"https://build4u.in/privacy-policy/\"}</script>",
+    "htmlAttrs": "lang=\"en-IN\" class=\"rd\" data-theme=\"light\"",
+    "bodyAttrs": "",
+    "head_extra": "<meta name=\"theme-color\" content=\"#f7fbff\" />\n    <meta name=\"robots\" content=\"index, follow\" />\n    <link rel=\"canonical\" href=\"https://build4u.in/privacy-policy/\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Build4U\" />\n    <meta property=\"og:locale\" content=\"en_IN\" />\n    <meta property=\"og:url\" content=\"https://build4u.in/privacy-policy/\" />\n    <script>\n      try { if (sessionStorage.getItem('b4-intro') === '1') document.documentElement.classList.add('intro-seen'); } catch (e) {}\n    </script>\n    <noscript>\n      <style>.reveal{opacity:1!important;transform:none!important}</style>\n    </noscript>",
+    "head_assets": [
+      "<link rel=\"stylesheet\" href=\"{{THEME}}/css/common.css\">",
+      "<script defer src=\"{{THEME}}/js/theme.js\"></script>"
+    ]
+  }
+}

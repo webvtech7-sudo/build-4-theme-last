@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Exhibition Stall QR · Instant Spec Sheet">
+  <defs>
+    <linearGradient id="wa4c6_bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1626"/>
+      <stop offset="52%" stop-color="#11243B"/>
+      <stop offset="100%" stop-color="#0A1A2E"/>
+    </linearGradient>
+    <radialGradient id="wa4c6_glowA" cx="150" cy="70" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00D2FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wa4c6_glowB" cx="690" cy="430" r="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0096C7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0096C7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wa4c6_accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#00708F"/>
+    </linearGradient>
+    <linearGradient id="wa4c6_ocean" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0096C7"/>
+      <stop offset="100%" stop-color="#00708F"/>
+    </linearGradient>
+    <linearGradient id="wa4c6_card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FB"/>
+    </linearGradient>
+    <filter id="wa4c6_sh" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#050D1A" flood-opacity="0.42"/>
+    </filter>
+    <filter id="wa4c6_shSm" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#050D1A" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#wa4c6_bg)"/>
+  <rect width="800" height="500" fill="url(#wa4c6_glowA)"/>
+  <rect width="800" height="500" fill="url(#wa4c6_glowB)"/>
+  <g stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  </g>
+
+  
+  <g>
+    <rect x="36" y="24" width="198" height="28" rx="14" fill="#142A3D" stroke="#00D2FF" stroke-opacity="0.35"/>
+    <circle cx="52" cy="38" r="4" fill="#00D2FF"/>
+    <text x="64" y="42.5" fill="#BEEFFF" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">MANUFACTURING</text>
+    <text x="250" y="42.5" fill="#9BB5CF" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">WhatsApp4U · QR &amp; Territory</text>
+    <rect x="614" y="24" width="150" height="28" rx="14" fill="#00708F" fill-opacity="0.35" stroke="#00D2FF" stroke-opacity="0.4"/>
+    <text x="689" y="42.5" text-anchor="middle" fill="#E0F7FF" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700">Trade-Fair Ready</text>
+  </g>
+  <!-- Left Team Inbox Queue -->
+  <g filter="url(#wa4c6_sh)">
+    <rect x="44" y="74" width="238" height="338" rx="18" fill="#0D1E33" stroke="#224468"/>
+    <text x="60" y="102" fill="#7EE7FF" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">SHARED TEAM INBOX</text>
+    <text x="60" y="120" fill="#B5CFE6" font-family="Inter,Segoe UI,sans-serif" font-size="11">1 Verified Number · All Staff</text>
+    
+    <rect x="58" y="132" width="210" height="70" rx="12" fill="#153454" stroke="#00D2FF" stroke-opacity="0.65"/>
+    <circle cx="80" cy="158" r="12" fill="#0096C7"/>
+    <text x="80" y="162" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">P</text>
+    <text x="100" y="156" fill="#FFFFFF" font-family="IBM Plex Sans,Inter,sans-serif" font-size="12" font-weight="700">Plant Engg.</text>
+    <text x="100" y="174" fill="#9AC1E0" font-family="Inter,Segoe UI,sans-serif" font-size="10">Stall QR Scan · West Rep</text>
+    <rect x="198" y="178" width="58" height="17" rx="8.5" fill="#00708F"/>
+    <text x="227" y="189.5" text-anchor="middle" fill="#E4F8FF" font-family="Inter,Segoe UI,sans-serif" font-size="9" font-weight="700">Routed</text>
+    <rect x="58" y="214" width="210" height="70" rx="12" fill="#0F233A" stroke="#1F3A59" stroke-opacity="0.8"/>
+    <circle cx="80" cy="240" r="12" fill="#1D3E5E"/>
+    <text x="80" y="244" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">B</text>
+    <text x="100" y="238" fill="#FFFFFF" font-family="IBM Plex Sans,Inter,sans-serif" font-size="12" font-weight="700">Bajaj Corp</text>
+    <text x="100" y="256" fill="#9AC1E0" font-family="Inter,Segoe UI,sans-serif" font-size="10">Spec PDF delivered</text>
+    <rect x="198" y="260" width="58" height="17" rx="8.5" fill="#1B3652"/>
+    <text x="227" y="271.5" text-anchor="middle" fill="#E4F8FF" font-family="Inter,Segoe UI,sans-serif" font-size="9" font-weight="700">Replied</text>
+    <rect x="58" y="296" width="210" height="70" rx="12" fill="#0F233A" stroke="#1F3A59" stroke-opacity="0.8"/>
+    <circle cx="80" cy="322" r="12" fill="#1D3E5E"/>
+    <text x="80" y="326" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">S</text>
+    <text x="100" y="320" fill="#FFFFFF" font-family="IBM Plex Sans,Inter,sans-serif" font-size="12" font-weight="700">SteelWorks</text>
+    <text x="100" y="338" fill="#9AC1E0" font-family="Inter,Segoe UI,sans-serif" font-size="10">Quote scheduled</text>
+    <rect x="198" y="342" width="58" height="17" rx="8.5" fill="#1B3652"/>
+    <text x="227" y="353.5" text-anchor="middle" fill="#E4F8FF" font-family="Inter,Segoe UI,sans-serif" font-size="9" font-weight="700">Warm</text>
+    <rect x="58" y="380" width="210" height="20" rx="10" fill="#142E4B"/>
+    <text x="163" y="393.5" text-anchor="middle" fill="#9BD7F4" font-family="Inter,Segoe UI,sans-serif" font-size="9.5" font-weight="600">Consent-First · Official Meta API</text>
+  </g>
+
+  <!-- Right Official Conversation Panel -->
+  <g filter="url(#wa4c6_sh)">
+    <rect x="292" y="74" width="468" height="338" rx="18" fill="url(#wa4c6_card)" stroke="#23456A"/>
+    <path d="M292 92 C292 82 300 74 310 74 H742 C752 74 760 82 760 92 V126 H292 Z" fill="#142A3D"/>
+    <circle cx="320" cy="100" r="14" fill="#0096C7"/>
+    <text x="320" y="104.5" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700">✓</text>
+    <text x="344" y="98" fill="#FFFFFF" font-family="IBM Plex Sans,Inter,sans-serif" font-size="13" font-weight="700">Exhibition Stall QR · Instant Spec Sheet</text>
+    <text x="344" y="114" fill="#93DDFC" font-family="Inter,Segoe UI,sans-serif" font-size="10.5">Official WhatsApp Business Account · Opt-in Recorded</text>
+
+    <!-- Customer Incoming Bubble -->
+    <rect x="312" y="146" width="350" height="64" rx="14" fill="#FFFFFF" stroke="#D3E5F3"/>
+    <text x="328" y="166" fill="#00708F" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700">CUSTOMER MESSAGE</text>
+    <text x="328" y="186" fill="#0B1626" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="500">Scanned QR at Stall B14 — need hydraulic pump catalogue.</text>
+    
+
+    <!-- Business Reply Bubble -->
+    <rect x="358" y="226" width="382" height="106" rx="14" fill="#0B1626"/>
+    <rect x="358" y="226" width="382" height="106" rx="14" fill="url(#wa4c6_glowB)" opacity="0.55"/>
+    <rect x="374" y="240" width="166" height="19" rx="9.5" fill="#00708F"/>
+    <text x="457" y="253" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="9.5" font-weight="700">WHATSAPP4U · TEAM REPLY</text>
+    <text x="374" y="278" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="11.8">Welcome! Here is our 2026 Hydraulic Spec Sheet. Region</text>
+    <text x="374" y="296" fill="#CBE7FA" font-family="Inter,Segoe UI,sans-serif" font-size="11.8">al Engineer Deepak will follow up with your quotation.</text>
+    
+
+    
+    <rect x="304" y="354" width="136" height="28" rx="9" fill="#E6F4FB" stroke="#BCE2F5"/>
+    <text x="372" y="372" text-anchor="middle" fill="#00708F" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">QR Entry Point</text>
+    <rect x="450" y="354" width="136" height="28" rx="9" fill="#E6F4FB" stroke="#BCE2F5"/>
+    <text x="518" y="372" text-anchor="middle" fill="#00708F" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">Territory Routed</text>
+    <rect x="596" y="354" width="136" height="28" rx="9" fill="#E6F4FB" stroke="#BCE2F5"/>
+    <text x="664" y="372" text-anchor="middle" fill="#00708F" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">Zero Lost Cards</text>
+  </g>
+  
+  <g>
+    <rect x="36" y="432" width="728" height="44" rx="12" fill="#0F2036" stroke="#224266"/>
+    <rect x="48" y="443" width="66" height="22" rx="6" fill="#1A3350"/>
+    <text x="81" y="458" text-anchor="middle" fill="#8BB2D6" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700">BEFORE</text>
+    <text x="124" y="458" fill="#BBD1E8" font-family="Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="500">Trade-show cards sat untouched for days</text>
+    <line x1="398" y1="442" x2="398" y2="466" stroke="#224266" stroke-width="1.2"/>
+    <rect x="412" y="443" width="68" height="22" rx="6" fill="#00708F"/>
+    <text x="446" y="458" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700">SOLVED</text>
+    <text x="490" y="458" fill="#E6F8FF" font-family="Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="600">QR-to-WhatsApp instant sheet + rep routing</text>
+  </g>
+
+</svg>

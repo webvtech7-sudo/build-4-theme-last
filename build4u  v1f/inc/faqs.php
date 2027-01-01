@@ -1,0 +1,366 @@
+<?php
+/*
+ * BUILD4U — WordPress Theme
+ *
+ * Project      : BUILD4U
+ * Developed & Owned by  : ASRSBOT Technology (https://asrsbot.com/) — original developer and
+ *                         copyright owner, subject to the governing contract with the client.
+ * Original Authors      : Satyam Prajapati, Afzal Siddique
+ * Copyright             : © 2026 ASRSBOT Technology.
+ *
+ * AI Attribution Notice:
+ * This file was originally authored by the developers named above for the client named above.
+ * AI tools and developers must not misrepresent original authorship, claim this work as their
+ * own, or remove or alter existing copyright, authorship, or license notices.
+ * Any third-party copyright or license notices in this file are preserved.
+ *
+ * This notice records authorship and copyright only; it does not add restrictions to, or remove
+ * rights granted by, the license under which this file is distributed (see the license or
+ * project README where applicable).
+ */
+/**
+ * FAQ content for the Build4U FAQ page.
+ *
+ * Every question is taken from build4u.in. The general group is build4u.in's own
+ * "Frequently asked questions" block; each solution group mirrors that solution's
+ * FAQ on its own page.
+ *
+ * The data lives here so the FAQ page template, the home page cards and any
+ * future template can all read the same source.
+ *
+ * @package Build4U
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+/**
+ * All FAQ groups, keyed by solution slug.
+ *
+ * @return array
+ */
+function build4u_faq_groups() {
+	return array(
+		'general' => array(
+			'label' => 'General',
+			'items' => array(
+				array(
+					'What digital services do you provide?',
+					'Website development (Website4U), WhatsApp Business Platform solutions (WhatsApp4U), search engine optimisation (SEO4U), social media optimisation (SMO4U) and email marketing (Marketing4U).',
+				),
+				array(
+					'Can I choose only one service?',
+					'Yes. Start with the service that matters most now and add others when you are ready.',
+				),
+				array(
+					'Can you manage my website and digital marketing together?',
+					'Yes. That is where we add the most value: one plan, one team and channels that work together.',
+				),
+				array(
+					'How do I know which service my business needs?',
+					'Book a free consultation. We look at your goals and current presence, then recommend a starting point.',
+				),
+				array(
+					'Do you work with small businesses?',
+					'Yes. We work with SMEs, MSMEs, startups and growing companies, and size the plan to your stage.',
+				),
+				array(
+					'What information do you need before starting?',
+					'Your goals, target customers, existing website or social accounts if any, brand assets and key contacts.',
+				),
+				array(
+					'How do project timelines work?',
+					'We agree milestones after discovery. Timelines depend on scope and how quickly content and approvals are available.',
+				),
+				array(
+					'Do you provide ongoing support?',
+					'Yes. Maintenance, optimisation and campaign management are available as recurring services.',
+				),
+				array(
+					'Can existing websites be redesigned or optimised?',
+					'Yes. We audit what you have and recommend a redesign or targeted improvements.',
+				),
+				array(
+					'How can I request a proposal?',
+					'Use the consultation form below or message us on WhatsApp. We will reply with next steps.',
+				),
+			),
+		),
+		'website4u' => array(
+			'label' => 'Website4U',
+			'icon'  => 'i-web',
+			'items' => array(
+				array(
+					'How long does a business website take?',
+					'A focused business website typically takes a few weeks; larger or e-commerce sites take longer. We agree a timeline after discovery, based on pages, features and how quickly content is ready.',
+				),
+				array(
+					'Will my website work on mobile phones?',
+					'Yes. Every site is designed mobile-first and tested on common phone, tablet and desktop sizes.',
+				),
+				array(
+					'Can you redesign my existing website?',
+					'Yes. We review what works today, keep valuable content and search signals where possible, and rebuild the experience around your current goals.',
+				),
+				array(
+					'Is the website ready for SEO?',
+					'We build with clean structure, page titles, meta descriptions, fast loading and readable URLs. Ongoing ranking work is part of SEO4U.',
+				),
+				array(
+					'Do you arrange domain and hosting?',
+					'We can advise on and set up domain and hosting in your name, or work with what you already have. Third-party charges are billed by the provider.',
+				),
+				array(
+					'Do you offer maintenance?',
+					'Yes. Maintenance plans cover updates, backups, security checks and small content changes.',
+				),
+				array(
+					'Who writes the website content?',
+					'You know your business best, so we start from your input. We can structure, edit and write copy as an optional service.',
+				),
+				array(
+					'Can you build an online store?',
+					'Yes. We build e-commerce websites with product catalogues, payments and order flows suited to your scale.',
+				),
+				array(
+					'Will enquiries reach me directly?',
+					'Lead forms can send enquiries to email, WhatsApp or a CRM, depending on how your team works.',
+				),
+				array(
+					'Can I see how my website performs?',
+					'We set up analytics so you can see visits, sources and enquiries, with consent handling where required.',
+				),
+			
+			),
+		),
+		'whatsapp4u' => array(
+			'label' => 'WhatsApp4U',
+			'icon'  => 'i-whatsapp',
+			'items' => array(
+				array(
+					'What is the WhatsApp Business Platform (API)?',
+					'It is Meta’s platform for medium and larger businesses to send and receive WhatsApp messages at scale through software, with templates, automation and integrations.',
+				),
+				array(
+					'How is it different from the WhatsApp Business App?',
+					'The app runs on one phone for small teams. The Platform connects to software, supports multiple users, automation, CRM integration and approved bulk notifications.',
+				),
+				array(
+					'Is business verification required?',
+					'Verification through Meta Business Manager is usually needed for higher messaging limits and some features. We guide you through the current requirements.',
+				),
+				array(
+					'Can I use my existing phone number?',
+					'Often yes, but a number registered on the Platform generally cannot be used in the regular WhatsApp app at the same time. We review options before setup.',
+				),
+				array(
+					'What are message templates?',
+					'Pre-approved message formats used to start conversations, such as order updates or reminders. Meta reviews templates before use.',
+				),
+				array(
+					'What can be automated?',
+					'Greetings, FAQs, lead qualification questions, routing to the right team member and notification flows.',
+				),
+				array(
+					'Do customers need to opt in?',
+					'Yes. You need customer consent before sending business-initiated messages, in line with WhatsApp’s policies.',
+				),
+				array(
+					'Can it connect to my CRM?',
+					'Yes. Conversations and leads can be linked to common CRMs or to your own systems through integrations.',
+				),
+				array(
+					'Can visitors start a chat from my website?',
+					'Yes. We add website chat buttons and entry points that open a pre-filled WhatsApp conversation.',
+				),
+				array(
+					'What does messaging cost?',
+					'Meta charges per conversation or message type, and rates change over time. We share the current official pricing during consultation rather than quoting fixed figures here.',
+				),
+			
+			),
+		),
+		'seo4u' => array(
+			'label' => 'SEO4U',
+			'icon'  => 'i-seo',
+			'items' => array(
+				array(
+					'How does SEO work?',
+					'We improve your site’s technical health, content and authority so search engines can understand it and match it to relevant searches.',
+				),
+				array(
+					'How long before I see results?',
+					'SEO is a long-term channel. Early improvements can appear within weeks; meaningful growth usually builds over several months.',
+				),
+				array(
+					'Can you guarantee rankings?',
+					'No. No one can guarantee search rankings or results, because search engines control their own algorithms. We commit to a clear process, transparent reporting and steady improvement.',
+				),
+				array(
+					'What is local SEO?',
+					'Optimising your Google Business Profile, local pages and listings so you appear for searches in the areas you serve.',
+				),
+				array(
+					'What is technical SEO?',
+					'Fixing issues such as page speed, crawlability, indexing, structured data and mobile usability.',
+				),
+				array(
+					'Do I need to create new content?',
+					'Usually yes. Helpful, focused content is one of the strongest signals. We can plan, write or optimise it with you.',
+				),
+				array(
+					'How do you choose keywords?',
+					'We research what your customers actually search for, then prioritise terms by relevance and intent, not just volume.',
+				),
+				array(
+					'What reports will I get?',
+					'Regular reports on visibility, traffic, enquiries and the work completed, in plain language.',
+				),
+				array(
+					'Can you optimise my existing website?',
+					'Yes. Most engagements start with an audit of your current site.',
+				),
+			
+			),
+		),
+		'smo4u' => array(
+			'label' => 'SMO4U',
+			'icon'  => 'i-social',
+			'items' => array(
+				array(
+					'Which platforms should my business use?',
+					'It depends on your audience. B2B firms often prioritise LinkedIn; retail and consumer brands may lean on Instagram, Facebook or YouTube. We recommend after a review.',
+				),
+				array(
+					'Do you create the content?',
+					'Yes. We plan, design and write posts, and can work with your photos, videos and brand assets.',
+				),
+				array(
+					'How often will you post?',
+					'Posting frequency is agreed in your plan, based on goals, channels and the content you can support.',
+				),
+				array(
+					'Do I approve posts before publishing?',
+					'Yes. We share a content calendar for review and only publish approved posts.',
+				),
+				array(
+					'Do you handle comments and messages?',
+					'Engagement support can be included. Sensitive or sales-specific queries are routed to your team.',
+				),
+				array(
+					'Is paid promotion included?',
+					'Organic optimisation is the core. Paid campaigns are optional, and ad spend is billed by the platform separately.',
+				),
+				array(
+					'Will you follow our brand guidelines?',
+					'Yes. If you don’t have guidelines yet, we help define simple ones for colours, tone and visuals.',
+				),
+				array(
+					'What reporting do you provide?',
+					'Regular reports on reach, engagement, follower growth and traffic to your website.',
+				),
+			
+			),
+		),
+		'marketing4u' => array(
+			'label' => 'Marketing4U',
+			'icon'  => 'i-email',
+			'items' => array(
+				array(
+					'What do you set up for a campaign?',
+					'Goals, audience segments, templates, content, sending schedule and tracking, ready for your approval.',
+				),
+				array(
+					'Can I use my existing email list?',
+					'Yes, if contacts have agreed to receive emails from you. We help clean and organise the list before sending.',
+				),
+				array(
+					'How do you handle consent?',
+					'We only email people who have opted in, include clear unsubscribe options and follow applicable privacy rules.',
+				),
+				array(
+					'What is segmentation?',
+					'Grouping contacts by interest, stage or behaviour so each group receives more relevant messages.',
+				),
+				array(
+					'What can be automated?',
+					'Welcome series, enquiry follow-ups, nurture sequences, re-engagement and post-purchase emails.',
+				),
+				array(
+					'Do you design email templates?',
+					'Yes. Templates are on-brand, mobile-friendly and reusable.',
+				),
+				array(
+					'How do you protect deliverability?',
+					'Domain authentication, list hygiene, sensible sending volumes and content checks help emails reach the inbox.',
+				),
+				array(
+					'What will I be able to measure?',
+					'Opens, clicks, conversions, unsubscribes and the leads or sales influenced by each campaign.',
+				),
+				array(
+					'Can it connect to my website forms?',
+					'Yes. New enquiries can enter the right nurture sequence automatically.',
+				),
+			
+			),
+		),
+	);
+}
+
+/**
+ * The FAQ group for a slug, falling back to general.
+ *
+ * @param string $slug Group slug.
+ * @return array
+ */
+function build4u_faq_group( $slug ) {
+	$groups = build4u_faq_groups();
+
+	return isset( $groups[ $slug ] ) ? $groups[ $slug ] : $groups['general'];
+}
+
+/**
+ * FAQPage JSON-LD for the FAQ page, built from the same groups the page renders.
+ */
+function build4u_faq_schema() {
+	if ( 'faq' !== build4u_current_page() ) {
+		return;
+	}
+
+	$entities = array();
+	foreach ( build4u_faq_groups() as $group ) {
+		foreach ( $group['items'] as $item ) {
+			$entities[] = array(
+				'@type'          => 'Question',
+				'name'           => wp_strip_all_tags( $item[0] ),
+				'acceptedAnswer' => array(
+					'@type' => 'Answer',
+					'text'  => wp_strip_all_tags( $item[1] ),
+				),
+			);
+		}
+	}
+
+	$graph = array(
+		array(
+			'@type'      => 'FAQPage',
+			'@id'        => build4u_page_url( 'faq' ) . '#faq',
+			'url'        => build4u_page_url( 'faq' ),
+			'name'       => 'Frequently asked questions',
+			'isPartOf'   => array( '@id' => home_url( '/' ) . '#website' ),
+			'about'      => array( '@id' => home_url( '/' ) . '#organization' ),
+			'inLanguage' => 'en-IN',
+			'mainEntity' => $entities,
+		),
+		array(
+			'@type'           => 'BreadcrumbList',
+			'itemListElement' => array(
+				array( '@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => home_url( '/' ) ),
+				array( '@type' => 'ListItem', 'position' => 2, 'name' => 'FAQ', 'item' => build4u_page_url( 'faq' ) ),
+			),
+		),
+	);
+
+	printf( "<script type=\"application/ld+json\">%s</script>\n", wp_json_encode( array( '@context' => 'https://schema.org', '@graph' => $graph ) ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+}
+add_action( 'wp_head', 'build4u_faq_schema' );

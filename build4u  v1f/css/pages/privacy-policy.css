@@ -1,0 +1,321 @@
+/*
+ * BUILD4U — WordPress Theme
+ *
+ * Project      : BUILD4U
+ * Developed & Owned by  : ASRSBOT Technology (https://asrsbot.com/) — original developer and
+ *                         copyright owner, subject to the governing contract with the client.
+ * Original Authors      : Satyam Prajapati, Afzal Siddique
+ * Copyright             : © 2026 ASRSBOT Technology.
+ *
+ * AI Attribution Notice:
+ * This file was originally authored by the developers named above for the client named above.
+ * AI tools and developers must not misrepresent original authorship, claim this work as their
+ * own, or remove or alter existing copyright, authorship, or license notices.
+ * Any third-party copyright or license notices in this file are preserved.
+ *
+ * This notice records authorship and copyright only; it does not add restrictions to, or remove
+ * rights granted by, the license under which this file is distributed (see the license or
+ * project README where applicable).
+ */
+
+/* ============================================================================
+   Build4U Legal Pages — Privacy Policy (10px Radius System)
+   ============================================================================ */
+
+#main.b4u-final-content .legal-hero {
+  position: relative;
+  padding: clamp(132px, 12vw, 168px) 0 64px;
+  overflow: hidden;
+  background:
+    radial-gradient(840px 520px at 82% 24%, rgba(0, 150, 199, 0.24), transparent 62%),
+    linear-gradient(155deg, #071426 0%, #0B1626 58%, #0E243B 100%);
+  color: #FFFFFF;
+}
+
+#main.b4u-final-content .legal-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('../../assets/images/grid.svg');
+  background-size: 160px 160px;
+  opacity: 0.12;
+  mask-image: radial-gradient(ellipse at 65% 35%, #000, transparent 74%);
+  pointer-events: none;
+}
+
+#main.b4u-final-content .legal-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+#main.b4u-final-content .legal-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #9BB8D4;
+}
+
+#main.b4u-final-content .legal-breadcrumb a {
+  color: #B9D4EC;
+  text-decoration: none;
+}
+
+#main.b4u-final-content .legal-breadcrumb a:hover {
+  color: #7EE4FF;
+}
+
+#main.b4u-final-content .legal-breadcrumb span[aria-current] {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+#main.b4u-final-content .legal-hero-inner {
+  max-width: 780px;
+}
+
+#main.b4u-final-content .legal-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 13px;
+  border-radius: 10px;
+  background: rgba(0, 210, 255, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(126, 228, 255, 0.28);
+  color: #8CF0FF;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+#main.b4u-final-content .legal-title {
+  margin: 18px 0 14px;
+  font-size: clamp(2.1rem, 4vw, 3.4rem) !important;
+  font-weight: 600;
+  line-height: 1.08 !important;
+  letter-spacing: -0.035em;
+  color: #FFFFFF !important;
+}
+
+#main.b4u-final-content .legal-lead {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.72;
+  color: #C7DBEE;
+}
+
+#main.b4u-final-content .legal-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin-top: 24px;
+  padding-top: 20px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+#main.b4u-final-content .legal-meta-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+#main.b4u-final-content .legal-meta-owner {
+  font-size: 13.8px;
+  font-weight: 500;
+  color: #BFD6EC;
+}
+
+#main.b4u-final-content .legal-body {
+  padding: 56px 0 92px;
+  background: linear-gradient(180deg, #F4F7FB 0%, #EEF3F9 100%);
+}
+
+#main.b4u-final-content .legal-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 34px;
+  align-items: start;
+}
+
+#main.b4u-final-content .legal-sheet {
+  display: grid;
+  gap: 28px;
+  padding: clamp(28px, 4vw, 48px);
+  border-radius: 10px;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 1px rgba(11, 22, 38, 0.075), 0 12px 28px -18px rgba(11, 22, 38, 0.2);
+}
+
+#main.b4u-final-content .legal-section {
+  padding-bottom: 26px;
+  box-shadow: inset 0 -1px 0 rgba(11, 22, 38, 0.07);
+  scroll-margin-top: 112px;
+}
+
+#main.b4u-final-content .legal-section:last-child {
+  padding-bottom: 0;
+  box-shadow: none;
+}
+
+#main.b4u-final-content .legal-num {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #00708F;
+}
+
+#main.b4u-final-content .legal-section h2 {
+  margin: 0 0 10px;
+  font-size: 1.38rem !important;
+  font-weight: 600;
+  line-height: 1.25 !important;
+  letter-spacing: -0.02em;
+  color: #0B1626 !important;
+}
+
+#main.b4u-final-content .legal-section p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.78;
+  color: #33465C;
+}
+
+#main.b4u-final-content .legal-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+#main.b4u-final-content .legal-contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 18px;
+  border-radius: 10px;
+  background: #F4F7FB;
+  box-shadow: inset 0 0 0 1px #DCE6F2;
+  color: #0B1626;
+  text-decoration: none;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+#main.b4u-final-content a.legal-contact-card:hover {
+  background: #E8F5FA;
+  box-shadow: inset 0 0 0 1px rgba(0, 150, 199, 0.35);
+}
+
+#main.b4u-final-content .legal-contact-card--wide {
+  grid-column: 1 / -1;
+}
+
+#main.b4u-final-content .legal-contact-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5A6B82;
+}
+
+#main.b4u-final-content .legal-contact-card strong {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0B1626;
+}
+
+#main.b4u-final-content .legal-note {
+  margin-top: 20px !important;
+  padding: 16px 18px;
+  border-radius: 10px;
+  background: #F0F8FC;
+  box-shadow: inset 4px 0 0 #0096C7;
+  font-size: 14.5px !important;
+  color: #26364D !important;
+}
+
+#main.b4u-final-content .legal-aside {
+  position: sticky;
+  top: 104px;
+  display: grid;
+  gap: 16px;
+}
+
+#main.b4u-final-content .legal-aside-card {
+  padding: 22px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 1px rgba(11, 22, 38, 0.075), 0 10px 24px -16px rgba(11, 22, 38, 0.2);
+}
+
+#main.b4u-final-content .legal-aside-title {
+  margin: 0 0 12px;
+  font-size: 15px !important;
+  font-weight: 700;
+  line-height: 1.3 !important;
+  color: #0B1626 !important;
+}
+
+#main.b4u-final-content .legal-aside-links {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#main.b4u-final-content .legal-aside-links a {
+  display: block;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 13.8px;
+  font-weight: 500;
+  color: #33465C;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+#main.b4u-final-content .legal-aside-links a:hover {
+  background: #EBF7FC;
+  color: #00708F;
+}
+
+@media (max-width: 960px) {
+  #main.b4u-final-content .legal-layout {
+    grid-template-columns: 1fr;
+  }
+
+  #main.b4u-final-content .legal-aside {
+    position: static;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  #main.b4u-final-content .legal-hero {
+    padding: 48px 0 48px;
+  }
+
+  #main.b4u-final-content .legal-body {
+    padding: 36px 0 64px;
+  }
+
+  #main.b4u-final-content .legal-sheet {
+    padding: 24px 20px;
+  }
+
+  #main.b4u-final-content .legal-contact-grid,
+  #main.b4u-final-content .legal-aside {
+    grid-template-columns: 1fr;
+  }
+}

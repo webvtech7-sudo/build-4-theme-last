@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="2026 Foundation &amp; Competitive Batches">
+  <defs>
+    <linearGradient id="w4c6_bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1626"/>
+      <stop offset="52%" stop-color="#11243B"/>
+      <stop offset="100%" stop-color="#0A1A2E"/>
+    </linearGradient>
+    <radialGradient id="w4c6_glowA" cx="150" cy="70" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00D2FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="w4c6_glowB" cx="690" cy="430" r="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0096C7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0096C7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="w4c6_accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#00708F"/>
+    </linearGradient>
+    <linearGradient id="w4c6_ocean" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0096C7"/>
+      <stop offset="100%" stop-color="#00708F"/>
+    </linearGradient>
+    <linearGradient id="w4c6_card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FB"/>
+    </linearGradient>
+    <filter id="w4c6_sh" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#050D1A" flood-opacity="0.42"/>
+    </filter>
+    <filter id="w4c6_shSm" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#050D1A" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#w4c6_bg)"/>
+  <rect width="800" height="500" fill="url(#w4c6_glowA)"/>
+  <rect width="800" height="500" fill="url(#w4c6_glowB)"/>
+  <g stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  </g>
+
+  
+  <g>
+    <rect x="36" y="24" width="198" height="28" rx="14" fill="#142A3D" stroke="#00D2FF" stroke-opacity="0.35"/>
+    <circle cx="52" cy="38" r="4" fill="#00D2FF"/>
+    <text x="64" y="42.5" fill="#BEEFFF" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">EDUCATION</text>
+    <text x="250" y="42.5" fill="#9BB5CF" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">Website4U · Admissions</text>
+    <rect x="614" y="24" width="150" height="28" rx="14" fill="#00708F" fill-opacity="0.35" stroke="#00D2FF" stroke-opacity="0.4"/>
+    <text x="689" y="42.5" text-anchor="middle" fill="#E0F7FF" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700">Batch Finder</text>
+  </g>
+  <!-- Desktop Browser Frame -->
+  <g filter="url(#w4c6_sh)">
+    <rect x="44" y="72" width="540" height="338" rx="18" fill="url(#w4c6_card)" stroke="#23456A"/>
+    <path d="M44 90 C44 80 52 72 62 72 H566 C576 72 584 80 584 90 V108 H44 Z" fill="#142A3D"/>
+    <circle cx="64" cy="90" r="4.5" fill="#476B8E"/>
+    <circle cx="79" cy="90" r="4.5" fill="#0096C7"/>
+    <circle cx="94" cy="90" r="4.5" fill="#00D2FF"/>
+    <rect x="122" y="80" width="330" height="20" rx="10" fill="#0B1626"/>
+    <text x="287" y="94" text-anchor="middle" fill="#A6D9F5" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="600">scholarsacademy.in</text>
+
+    <!-- Website Hero Banner inside Browser -->
+    <rect x="68" y="124" width="492" height="126" rx="14" fill="#0B1626"/>
+    <rect x="68" y="124" width="492" height="126" rx="14" fill="url(#w4c6_glowA)" opacity="0.7"/>
+    <rect x="86" y="140" width="128" height="20" rx="10" fill="#00708F"/>
+    <text x="150" y="153.5" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="9.5" font-weight="700">BUSINESS READY</text>
+    <text x="86" y="182" fill="#FFFFFF" font-family="IBM Plex Sans,Inter,sans-serif" font-size="17" font-weight="700">2026 Foundation &amp; Competitive Batches</text>
+    <text x="86" y="202" fill="#B6D4EE" font-family="Inter,Segoe UI,sans-serif" font-size="11.5">Compare classroom &amp; online schedules before calling</text>
+    <rect x="86" y="214" width="176" height="26" rx="8" fill="url(#w4c6_ocean)"/>
+    <text x="174" y="231" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">Book Free Counselling</text>
+    <rect x="272" y="214" width="112" height="26" rx="8" fill="#142A3D" stroke="#00D2FF" stroke-opacity="0.4"/>
+    <text x="328" y="231" text-anchor="middle" fill="#8CE5FF" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="600">WhatsApp Chat</text>
+
+    
+    <rect x="68" y="266" width="152" height="82" rx="12" fill="#FFFFFF" stroke="#D8E8F5"/>
+    <rect x="80" y="280" width="28" height="28" rx="8" fill="#E6F4FB"/>
+    <circle cx="94" cy="294" r="6" fill="#0096C7"/>
+    <text x="80" y="324" fill="#0B1626" font-family="IBM Plex Sans,Inter,sans-serif" font-size="11.5" font-weight="700">Morning Batch A</text>
+    <text x="80" y="339" fill="#5A6B82" font-family="Inter,Segoe UI,sans-serif" font-size="10">Starts 15 Apr · 12 Seats</text>
+    <rect x="232" y="266" width="152" height="82" rx="12" fill="#FFFFFF" stroke="#D8E8F5"/>
+    <rect x="244" y="280" width="28" height="28" rx="8" fill="#E6F4FB"/>
+    <circle cx="258" cy="294" r="6" fill="#0096C7"/>
+    <text x="244" y="324" fill="#0B1626" font-family="IBM Plex Sans,Inter,sans-serif" font-size="11.5" font-weight="700">Weekend Online</text>
+    <text x="244" y="339" fill="#5A6B82" font-family="Inter,Segoe UI,sans-serif" font-size="10">Live + Recorded Notes</text>
+    <rect x="396" y="266" width="152" height="82" rx="12" fill="#FFFFFF" stroke="#D8E8F5"/>
+    <rect x="408" y="280" width="28" height="28" rx="8" fill="#E6F4FB"/>
+    <circle cx="422" cy="294" r="6" fill="#0096C7"/>
+    <text x="408" y="324" fill="#0B1626" font-family="IBM Plex Sans,Inter,sans-serif" font-size="11.5" font-weight="700">Counsellor Desk</text>
+    <text x="408" y="339" fill="#5A6B82" font-family="Inter,Segoe UI,sans-serif" font-size="10">Stream-wise callback</text>
+    <!-- Footer Line inside Browser -->
+    <rect x="68" y="362" width="492" height="32" rx="9" fill="#E6F4FB"/>
+    <circle cx="86" cy="378" r="5" fill="#0096C7"/>
+    <text x="100" y="382" fill="#0B1626" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="600">Business-tailored pages · Add Website4U + SEO4U anytime for search rankings</text>
+  </g>
+
+  <!-- Overlapping Smartphone Preview -->
+  <g filter="url(#w4c6_sh)">
+    <rect x="598" y="102" width="162" height="304" rx="26" fill="#0F223A" stroke="#00D2FF" stroke-opacity="0.45" stroke-width="1.6"/>
+    <rect x="608" y="114" width="142" height="280" rx="18" fill="#F4F7FB"/>
+    <rect x="655" y="120" width="48" height="5" rx="2.5" fill="#CBD9E8"/>
+    <rect x="618" y="136" width="122" height="84" rx="12" fill="#0B1626"/>
+    <text x="679" y="160" text-anchor="middle" fill="#7DD3FC" font-family="Inter,Segoe UI,sans-serif" font-size="9.5" font-weight="700">Batch View</text>
+    <text x="679" y="185" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans,Inter,sans-serif" font-size="17" font-weight="700">Clear Fees</text>
+    <text x="679" y="205" text-anchor="middle" fill="#9BC8E8" font-family="Inter,Segoe UI,sans-serif" font-size="10">Seat status</text>
+
+    <rect x="618" y="232" width="122" height="42" rx="10" fill="#FFFFFF" stroke="#D8E8F5"/>
+    <rect x="628" y="244" width="76" height="6" rx="3" fill="#0B1626" opacity="0.8"/>
+    <rect x="628" y="256" width="96" height="5" rx="2.5" fill="#8EA6BF"/>
+
+    <rect x="618" y="284" width="122" height="42" rx="10" fill="#FFFFFF" stroke="#D8E8F5"/>
+    <rect x="628" y="296" width="84" height="6" rx="3" fill="#00708F"/>
+    <rect x="628" y="308" width="92" height="5" rx="2.5" fill="#8EA6BF"/>
+
+    <rect x="618" y="340" width="122" height="36" rx="10" fill="url(#w4c6_ocean)"/>
+    <text x="679" y="362" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700">Enquire Now →</text>
+  </g>
+  
+  <g>
+    <rect x="36" y="432" width="728" height="44" rx="12" fill="#0F2036" stroke="#224266"/>
+    <rect x="48" y="443" width="66" height="22" rx="6" fill="#1A3350"/>
+    <text x="81" y="458" text-anchor="middle" fill="#8BB2D6" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700">BEFORE</text>
+    <text x="124" y="458" fill="#BBD1E8" font-family="Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="500">Parents confused about batch seats</text>
+    <line x1="398" y1="442" x2="398" y2="466" stroke="#224266" stroke-width="1.2"/>
+    <rect x="412" y="443" width="68" height="22" rx="6" fill="#00708F"/>
+    <text x="446" y="458" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700">SOLVED</text>
+    <text x="490" y="458" fill="#E6F8FF" font-family="Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="600">Live batch schedule + stream callbacks</text>
+  </g>
+
+</svg>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Startup Cited Alongside Top Category Leaders">
+  <defs>
+    <linearGradient id="s4c2_bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1626"/>
+      <stop offset="52%" stop-color="#11243B"/>
+      <stop offset="100%" stop-color="#0A1A2E"/>
+    </linearGradient>
+    <radialGradient id="s4c2_glowA" cx="150" cy="70" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00D2FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="s4c2_glowB" cx="690" cy="430" r="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0096C7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0096C7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="s4c2_accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#00708F"/>
+    </linearGradient>
+    <linearGradient id="s4c2_ocean" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0096C7"/>
+      <stop offset="100%" stop-color="#00708F"/>
+    </linearGradient>
+    <linearGradient id="s4c2_card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FB"/>
+    </linearGradient>
+    <filter id="s4c2_sh" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#050D1A" flood-opacity="0.42"/>
+    </filter>
+    <filter id="s4c2_shSm" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#050D1A" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#s4c2_bg)"/>
+  <rect width="800" height="500" fill="url(#s4c2_glowA)"/>
+  <rect width="800" height="500" fill="url(#s4c2_glowB)"/>
+  <g stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  </g>
+
+  
+  <g>
+    <rect x="36" y="24" width="198" height="28" rx="14" fill="#142A3D" stroke="#00D2FF" stroke-opacity="0.35"/>
+    <circle cx="52" cy="38" r="4" fill="#00D2FF"/>
+    <text x="64" y="42.5" fill="#BEEFFF" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">STARTUP · GEO &amp; AIO</text>
+    <text x="250" y="42.5" fill="#9BB5CF" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">SEO4U · AI Search</text>
+    <rect x="614" y="24" width="150" height="28" rx="14" fill="#00708F" fill-opacity="0.35" stroke="#00D2FF" stroke-opacity="0.4"/>
+    <text x="689" y="42.5" text-anchor="middle" fill="#E0F7FF" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700">GEO + AIO + AEO</text>
+  </g>
+  <!-- Left Search and AI Overview Card -->
+  <g filter="url(#s4c2_sh)">
+    <rect x="44" y="74" width="462" height="338" rx="18" fill="url(#s4c2_card)" stroke="#23456A"/>
+    <!-- Search Input Bar -->
+    <rect x="64" y="94" width="422" height="38" rx="19" fill="#EEF3F9" stroke="#C8DEEE"/>
+    <circle cx="86" cy="113" r="6.5" fill="none" stroke="#00708F" stroke-width="2"/>
+    <line x1="91" y1="118" x2="96" y2="123" stroke="#00708F" stroke-width="2" stroke-linecap="round"/>
+    <text x="108" y="117" fill="#0B1626" font-family="Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="600">best fleet tracking software for Indian SMEs</text>
+
+    <!-- Organic / Maps Highlight -->
+    <rect x="64" y="148" width="422" height="114" rx="14" fill="#FFFFFF" stroke="#CFE4F4"/>
+    <rect x="80" y="162" width="214" height="20" rx="10" fill="#E4F4FC"/>
+    <text x="92" y="175.5" fill="#00708F" font-family="Inter,Segoe UI,sans-serif" font-size="9.5" font-weight="700">AI SEARCH OVERVIEW · BRAND CITED</text>
+    <text x="80" y="202" fill="#0B1626" font-family="IBM Plex Sans,Inter,sans-serif" font-size="14.5" font-weight="700">Startup Cited Alongside Top Category Leaders</text>
+    <text x="80" y="220" fill="#0096C7" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="600">yourstartup.in/sme-fleet-guide</text>
+    <text x="80" y="242" fill="#4B607A" font-family="Inter,Segoe UI,sans-serif" font-size="11">Factual use cases, pricing factors &amp; clean business entity data.</text>
+
+    <!-- AI Overview / Direct Answer Box -->
+    <rect x="64" y="276" width="422" height="118" rx="14" fill="#0B1626"/>
+    <rect x="64" y="276" width="422" height="118" rx="14" fill="url(#s4c2_glowA)" opacity="0.65"/>
+    <circle cx="84" cy="298" r="7" fill="#00D2FF" fill-opacity="0.22"/>
+    <circle cx="84" cy="298" r="3.5" fill="#00D2FF"/>
+    <text x="100" y="302" fill="#7EE7FF" font-family="IBM Plex Sans,Inter,sans-serif" font-size="12" font-weight="700">Direct Comparison Answer</text>
+    <text x="80" y="330" fill="#E4F3FF" font-family="Inter,Segoe UI,sans-serif" font-size="11.5">Clearly defines who it helps, setup time, and support model.</text>
+    <text x="80" y="352" fill="#A9C8E4" font-family="Inter,Segoe UI,sans-serif" font-size="11">Reduces heavy dependence on paid search clicks.</text>
+    <rect x="80" y="366" width="136" height="18" rx="9" fill="#00708F"/>
+    <text x="148" y="378.5" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="9.5" font-weight="700">Verified Brand Source ✓</text>
+  </g>
+
+  <!-- Right 5-Method and Growth Trend Panel -->
+  <g filter="url(#s4c2_sh)">
+    <rect x="522" y="74" width="238" height="338" rx="18" fill="#0F223A" stroke="#00D2FF" stroke-opacity="0.35"/>
+    <text x="540" y="102" fill="#7EE7FF" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">ACTIVE METHODS</text>
+    <text x="540" y="121" fill="#FFFFFF" font-family="IBM Plex Sans,Inter,sans-serif" font-size="14" font-weight="700">5-in-1 Search Stack</text>
+    
+    <rect x="540" y="134" width="62" height="24" rx="8" fill="#142A3D" stroke="#254261"/>
+    <text x="571" y="149.5" text-anchor="middle" fill="#7C9BB8" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">SEO</text>
+    <rect x="610" y="134" width="62" height="24" rx="8" fill="#0096C7" stroke="#00D2FF"/>
+    <text x="641" y="149.5" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">GEO</text>
+    <rect x="680" y="134" width="62" height="24" rx="8" fill="#0096C7" stroke="#00D2FF"/>
+    <text x="711" y="149.5" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">AIO</text>
+    <rect x="540" y="166" width="62" height="24" rx="8" fill="#142A3D" stroke="#254261"/>
+    <text x="571" y="181.5" text-anchor="middle" fill="#7C9BB8" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">SXO</text>
+    <rect x="610" y="166" width="62" height="24" rx="8" fill="#0096C7" stroke="#00D2FF"/>
+    <text x="641" y="181.5" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700">AEO</text>
+
+    <!-- Growth Sparkline Box -->
+    <rect x="540" y="210" width="202" height="114" rx="14" fill="#142A3D" stroke="#23486B"/>
+    <text x="556" y="232" fill="#9AC4E6" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="600">Organic Visibility Trend</text>
+    <path d="M556 302 L584 294 L612 284 L640 272 L668 256 L696 244 L724 228" fill="none" stroke="#00D2FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M556 302 L584 294 L612 284 L640 272 L668 256 L696 244 L724 228 V310 H556 Z" fill="#00D2FF" fill-opacity="0.14"/>
+    <circle cx="724" cy="228" r="5" fill="#FFFFFF" stroke="#00D2FF" stroke-width="2.5"/>
+
+    <!-- Outcome Pill -->
+    <rect x="540" y="338" width="202" height="58" rx="12" fill="url(#s4c2_ocean)"/>
+    <text x="556" y="362" fill="#FFFFFF" font-family="IBM Plex Sans,Inter,sans-serif" font-size="16" font-weight="700">AI Citations</text>
+    <text x="556" y="381" fill="#D4F4FF" font-family="Inter,Segoe UI,sans-serif" font-size="11">Organic discovery</text>
+  </g>
+  
+  <g>
+    <rect x="36" y="432" width="728" height="44" rx="12" fill="#0F2036" stroke="#224266"/>
+    <rect x="48" y="443" width="66" height="22" rx="6" fill="#1A3350"/>
+    <text x="81" y="458" text-anchor="middle" fill="#8BB2D6" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700">BEFORE</text>
+    <text x="124" y="458" fill="#BBD1E8" font-family="Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="500">Invisible in AI &amp; Google comparisons</text>
+    <line x1="398" y1="442" x2="398" y2="466" stroke="#224266" stroke-width="1.2"/>
+    <rect x="412" y="443" width="68" height="22" rx="6" fill="#00708F"/>
+    <text x="446" y="458" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700">SOLVED</text>
+    <text x="490" y="458" fill="#E6F8FF" font-family="Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="600">Proof-backed GEO pages + clear AIO facts</text>
+  </g>
+
+</svg>
