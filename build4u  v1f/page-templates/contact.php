@@ -73,7 +73,9 @@ get_header();
       <aside class="ctu2-hero-wa reveal" style="--delay:80ms" aria-label="WhatsApp fastest reply">
         <div class="ctu2-wa-head">
           <span class="ctu2-wa-kicker"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Fastest reply</span>
-          <span class="ctu2-wa-pill">Recommended</span>
+        </div>
+        <div class="ctu2-wa-qr">
+          <img src="<?php echo esc_url( build4u_theme_asset_url( 'assets/images/whatsapp-qr.png' ) ); ?>" alt="Scan to chat with Build4U on WhatsApp" width="602" height="602" decoding="async">
         </div>
         <h2>WhatsApp — talk to a real person</h2>
         <p>Message us on WhatsApp and tell us about your business. We reply personally — no bots, no ticket queues.</p>
